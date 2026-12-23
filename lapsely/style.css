@@ -1,0 +1,12 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #0c0c0d; color: #f4f4f5; font: 16px/1.8 system-ui, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 56px 20px 72px; }
+h1 { font-size: 28px; line-height: 1.4; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 40px 0 8px; }
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 1.3em; }
+a { color: inherit; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid #f4f4f5; outline-offset: 3px; }
+.sub { color: #a0a0a8; }
+.icon { display: block; width: 72px; height: 72px; border-radius: 16px; margin-bottom: 20px; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #2c2c30; }
